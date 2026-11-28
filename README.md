@@ -4,18 +4,18 @@ A blazing-fast, featherweight (~4 MB), zero-bloat native Android PDF reader buil
 
 ---
 
-## ✨ Features
+##  Features
 
-- **🚀 Instant WhatsApp & System Integration:** Registered OS-level Intent Filters (`ACTION_VIEW`, `ACTION_SEND`) to open PDFs directly when tapped in WhatsApp, Gmail, Telegram, or File Managers.
-- **⚡ Featherweight Native Engine:** Powered by Android's built-in `PdfRenderer` with custom LRU bitmap caching—no bulky 30 MB C++ third-party bloatware.
-- **🖤 True AMOLED Dark Mode:** Instant one-tap color inversion using hardware GPU color matrices—saves battery on OLED screens with pure `#000000` blacks and zero re-rendering overhead.
-- **📜 Butter-Smooth 120Hz Scrubber:** Continuous, fractional scroll position tracking with a refined, ultra-slim 2.5dp micro-scrubber bar that glides with pixel precision.
-- **🔍 In-Document Text Search:** Integrated CMap and glyph decoding engine (`pdfbox-android`) to accurately find words and phrases across font-subsetted documents with match counters and jump navigation.
-- **📱 Chromeless Reading Canvas:** Auto-hiding translucent glass HUD for distraction-free reading with fluid pinch-to-zoom and pan gestures.
+- ** Instant WhatsApp & System Integration:** Registered OS-level Intent Filters (`ACTION_VIEW`, `ACTION_SEND`) to open PDFs directly when tapped in WhatsApp, Gmail, Telegram, or File Managers.
+- ** Featherweight Native Engine:** Powered by Android's built-in `PdfRenderer` with custom LRU bitmap caching—no bulky 30 MB C++ third-party bloatware.
+- ** True AMOLED Dark Mode:** Instant one-tap color inversion using hardware GPU color matrices—saves battery on OLED screens with pure `#000000` blacks and zero re-rendering overhead.
+- ** Butter-Smooth 120Hz Scrubber:** Continuous, fractional scroll position tracking with a refined, ultra-slim 2.5dp micro-scrubber bar that glides with pixel precision.
+- ** In-Document Text Search:** Integrated CMap and glyph decoding engine (`pdfbox-android`) to accurately find words and phrases across font-subsetted documents with match counters and jump navigation.
+- ** Chromeless Reading Canvas:** Auto-hiding translucent glass HUD for distraction-free reading with fluid pinch-to-zoom and pan gestures.
 
 ---
 
-## 🛠️ Tech Stack & Architecture
+## Tech Stack & Architecture
 
 - **Language:** Kotlin 2.0
 - **UI Framework:** Jetpack Compose + Material 3 (Edge-to-Edge)
@@ -26,7 +26,7 @@ A blazing-fast, featherweight (~4 MB), zero-bloat native Android PDF reader buil
 
 ---
 
-## 🚀 Building & Running
+## Building & Running
 
 1. Clone the repository:
    ```bash
